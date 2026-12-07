@@ -65,23 +65,13 @@ I'm a forward-thinking **Full Stack ROR Developer** based in Rangpur, Bangladesh
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-[![Bongo-AGI v1.0](https://github-readme-stats.vercel.app/api/pin/?username=shiboshreeroydev&repo=bongo-agi&theme=tokyonight)](https://github.com/shiboshreeroydev/bongo-agi)
-[![Invoice Chaser](https://github-readme-stats.vercel.app/api/pin/?username=shiboshreeroydev&repo=invoice-chaser&theme=tokyonight)](https://github.com/shiboshreeroydev/invoice-chaser)
-[![Last Time](https://github-readme-stats.vercel.app/api/pin/?username=shiboshreeroydev&repo=last-time&theme=tokyonight)](https://github.com/shiboshreeroydev/last-time)
-[![muse-vscode](https://github-readme-stats.vercel.app/api/pin/?username=shiboshreeroydev&repo=muse-vscode&theme=tokyonight)](https://github.com/shiboshreeroydev/muse-vscode)
-[![FORGE-X](https://github-readme-stats.vercel.app/api/pin/?username=shiboshreeroydev&repo=forge-x&theme=tokyonight)](https://github.com/shiboshreeroydev/forge-x)
-
-</div>
-
-| Project | What it is |
-|---|---|
-| [Bongo-AGI v1.0](https://github.com/shiboshreeroydev/bongo-agi) | Lightweight 1.5B coding model — QLoRA fine-tune of Qwen2.5-Coder-1.5B, trained on Kaggle T4, 93.99% mean token accuracy, runs via Ollama |
-| [Invoice Chaser](https://github.com/shiboshreeroydev/invoice-chaser) | Freelancer invoice chaser with auto-escalation, chase log and printable demand letters — free, no account, runs in the browser |
-| [Last Time](https://github.com/shiboshreeroydev/last-time) | "When did I last do this?" memory log — no notifications, no account, works offline |
-| [muse-vscode](https://github.com/shiboshreeroydev/muse-vscode) | Chat with Muse inside VS Code, plus a Bridge so the Muse in your browser can read/write the project open in VS Code |
-| [FORGE-X](https://github.com/shiboshreeroydev/forge-x) | Dependency-free 2D browser game engine + Ember Arena reference game |
+| Project | Language | What it is |
+|---|---|---|
+| [Bongo-AGI v1.0](https://github.com/shiboshreeroydev/bongo-agi) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Lightweight 1.5B coding model — QLoRA fine-tune of Qwen2.5-Coder-1.5B, trained on Kaggle T4, 93.99% mean token accuracy, runs via Ollama |
+| [Invoice Chaser](https://github.com/shiboshreeroydev/invoice-chaser) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Freelancer invoice chaser with auto-escalation, chase log and printable demand letters — free, no account, runs in the browser |
+| [Last Time](https://github.com/shiboshreeroydev/last-time) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | "When did I last do this?" memory log — no notifications, no account, works offline |
+| [muse-vscode](https://github.com/shiboshreeroydev/muse-vscode) | ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) | Chat with Muse inside VS Code, plus a Bridge so the Muse in your browser can read/write the project open in VS Code |
+| [FORGE-X](https://github.com/shiboshreeroydev/forge-x) | ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) | Dependency-free 2D browser game engine + Ember Arena reference game |
 
 ---
 
@@ -111,12 +101,11 @@ Work found on my portfolio [shiboshreeroydev.netlify.app](https://shiboshreeroyd
 
 <div align="center">
 
-![Shiboshree's GitHub stats](https://github-readme-stats.vercel.app/api?username=shiboshreeroydev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shiboshreeroydev&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shiboshreeroydev&theme=tokyonight&hide_border=true)
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=shiboshreeroydev&theme=tokyonight&no-frame=true&row=1&column=6)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shiboshreeroydev&theme=tokyonight)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shiboshreeroydev&theme=tokyonight)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shiboshreeroydev&theme=tokyonight)
+![Repos Per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shiboshreeroydev&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=shiboshreeroydev&theme=tokyonight)
 
 </div>
 
